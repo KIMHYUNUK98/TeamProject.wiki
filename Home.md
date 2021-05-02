@@ -1,7 +1,7 @@
 Attendance Management CRUD
 ==========================
 
-![이미지](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.the-pr.co.kr%2Fnews%2FarticleView.html%3Fidxno%3D15289&psig=AOvVaw2fn9MzbromdXsbk9MENRVZ&ust=1620045387496000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMCKiMKBq_ACFQAAAAAdAAAAABAD)
+![이미지](./img/image.jpg)
 
 **수업의 출석여부 및 학생의 정보 조회를 수월하기 위한 프로그램입니다!!**  
 
