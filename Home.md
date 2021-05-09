@@ -1,15 +1,20 @@
-![이미지](img/title.jpg)
+HOME
 ==========================
+![title](https://user-images.githubusercontent.com/76466882/117576076-64500380-b11f-11eb-874e-dd4a4301ee38.jpg)
 
 **수업의 출석여부 및 학생의 정보 조회를 수월하기 위한 프로그램입니다!!**  
 
-**메뉴얼**
-1. 파일에서 학생 정보 불러오기
-2. 학생 추가하기
-3. 명단에서 제거하기
-4. 메뉴 늘리기(업데이트)
-5. 파일로 업데이트 된 내용 저장하기
-6. 출력하기(모두 출력)
-7. 학생 선택하기
-8. 학생 학점 부여하기
-9. 학번 / 이름으로 학생 찾기
+## 목차  
+
+🏠 [Home](https://github.com/KIMHYUNUK98/TeamProject/wiki)
+
+📖 [사용 가이드](https://github.com/KIMHYUNUK98/TeamProject/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)  
+
+## 팀원 소개
+
+>👩🏻‍💻 전산전자공학부 18학번 고혜리  
+>CRUD 프로그램 주제 기획, 구조체 및 함수 생성, WIKI 정리, README.md 보완
+
+
+>🧑🏻‍💻 전산전자공학부 18학번 김현욱  
+>팀 Repo 관리, CRUD 메인 함수 구성, WIKI 정리, README.md 보완  
