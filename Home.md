@@ -10,7 +10,7 @@ HOME
 
 📖 [사용 가이드](https://github.com/KIMHYUNUK98/TeamProject/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)  
 
-## 팀원 소개
+## 팀
 
 >👩🏻‍💻 전산전자공학부 18학번 고혜리  
 >CRUD 프로그램 주제 기획, 구조체 및 함수 생성, WIKI 정리, README.md 보완
