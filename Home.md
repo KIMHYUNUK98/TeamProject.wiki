@@ -10,6 +10,8 @@
 
 ⚙️ [함수 설명](https://github.com/KIMHYUNUK98/TeamProject/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 
+📆 [개발 일정](https://github.com/KIMHYUNUK98/TeamProject/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A0%95)
+
 ## 팀
 
 >👩🏻‍💻 전산전자공학부 18학번 고혜리  
