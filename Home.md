@@ -8,6 +8,8 @@
 
 📖 [사용 가이드](https://github.com/KIMHYUNUK98/TeamProject/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)  
 
+⚙️ [함수 설명](https://github.com/KIMHYUNUK98/TeamProject/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
+
 ## 팀
 
 >👩🏻‍💻 전산전자공학부 18학번 고혜리  
